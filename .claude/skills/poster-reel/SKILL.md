@@ -1,11 +1,12 @@
 ---
 name: poster-reel
-description: The user's preferred edit style for reels and TikToks since Dec 2026 - editorial motion posters (cream / black / red), black-and-white cutout of the speaker, giant Arabic keywords, 3D objects, camera pans with motion blur. Use whenever they ask to edit a reel, TikTok, short or vertical video ("edit", "montage", "dirli reel", "kima had style"), unless they name another style.
+description: Editorial motion-poster edit style (cream / black / red, black-and-white cutout, giant Arabic keywords, 3D objects). NOT the default - the user saw a Bilux video made this way and rejected it. Use only if they ask for the poster style by name.
 ---
 
 # Poster reel
 
-Taken from a reference reel the user chose. Copy the editing language only: never the
+The user rejected the first video made in this style; do not use it unless they ask for it.
+Taken from a reference reel the user linked. Copy the editing language only: never the
 reference's person, words, name or handle. Reply in Algerian Darija, Latin letters.
 
 ## Look
