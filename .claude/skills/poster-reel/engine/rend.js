@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');const [,,a,b,out]=process.argv;(async()=>{const br=await chromium.launch({args:['--allow-file-access-from-files','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await br.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>m.type()=='error'&&console.log(m.text()));
+await p.goto('file://'+__dirname+'/v.html');await p.evaluate(()=>Promise.all([300,700,800].map(w=>document.fonts.load(w+' 50px F','ب')).concat(document.fonts.load('50px N','1'))));
+const list=b=='list'?a.split(',').map(Number):Array.from({length:b-a},(_,i)=>+a+i);
+for(const n of list){await p.evaluate(n=>draw(n),n);await p.screenshot({path:`${out}/${String(n).padStart(4,'0')}.jpg`,type:'jpeg',quality:93})}await br.close()})()

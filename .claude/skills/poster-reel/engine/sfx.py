@@ -1,0 +1,15 @@
+import re,runpy
+src=open('sfx_base.py').read().split("for c in (2.5")[0]
+exec(src)
+for c in (2.32,3.94,5.8,8.88,10.44,11.32,12.95,16.92,18.3,21.3,24.14,25.9,27.26,29.4,31.36,33.2):add(c-.27,whoosh(.44),.17)
+for c in (.5,3.44,5.06,8.34,9.3,22.2,24.62,26.68,28.86,30.8,34.0):add(c,hit(),.24)
+for c in (0,11.42,20.2):add(c,hit(),.42)
+add(15.14,hit(),.6);n=r.standard_normal(int(.9*sr));add(15.3,bp(n,150,1800)*np.exp(-T(.9)*5),.10)
+for i in range(7):add(15.5+i*.09,bp(r.standard_normal(2400),500,2500)*np.exp(-T(.05)*80),.12)
+for c in (14.3,14.567,14.833):add(c,tick(),.24)
+for c in (17.45,17.95):add(c,whoosh(.16),.22);add(c+.08,hit(),.2)
+for i in range(22):add(2.55+.8*(i/22)**1.6,tick(2300),.05)
+for i in range(9):add(3.97+i*.09,tick(700),.12)
+for i in range(18):add(32.0+i*.047,tick(2600),.05)
+for c in (25.95,26.6,30.8):add(c,ding(),.07)
+np.clip(o,-1,1).astype(np.float32).tofile('sfx.f32')
